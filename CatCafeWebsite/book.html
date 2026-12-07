@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+   <head>
+      <meta charset="UTF-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <title>Whiskers and Lattes Cat Cafe</title>
+      <link rel="stylesheet" href="style.css">
+          <link rel="preconnect" href="https://fonts.googleapis.com">
+          <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+          <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+      <script src="js/cafe.js"></script>
+   </head>
+   <body>
+      <nav class="navbar">
+         <a href="index.html" class="navbar-logo"><img src="images/catcafelogo.jpg" alt="catcafe logo" width="698" height="388"></a>
+         <div class="nav-links">
+            <ul>
+               <li><a href="index.html">Home</a></li>
+               <li><a href="about.html">About Us</a></li>
+               <li><a href="book.html">Booking</a></li>
+               <li><a href="menu.html">Menu</a></li>
+               <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+         </div>
+         <div class="hamburger" onclick="toggleMenu()" title="Menu">
+            &#9776;
+         </div>
+      </nav>
+      <main id="wrapper">
+         <h1>Book Now!</h1>
+         <p>Please fill out the form below to book your visit. We can't wait to welcome you!</p>
+        <!-- <img src="images/bookingpage.jpg" alt="" width="190" height="190">
+         <img src="images/bookingpagetwo.jpg" alt="" width="190" height="190"> -->
+         <fieldset>
+            <legend>Booking Form</legend>         
+
+          <div class="firstName">
+         <label for="firstName">First Name:</label>
+         <input type="text" id="firstName" name="firstName" placeholder="John">
+          </div>
+
+          <div class="lastName">
+         <label for="lastName">Last Name:</label>
+         <input type="text" id="lastName" name="lastName" placeholder="Smith">
+         </div>
+
+         <div class="email">
+         <label for="email">Enter Email:</label>
+         <input type="email" id="email" name="email" placeholder="john@email.com">
+         </div>
+         
+         
+         <div class="phoneNumber">
+         <label for="phoneNumber">Enter Phone Number:</label>
+         <input type="tel" id="phoneNumber" name="phone" placeholder="905-735-2211">
+         </div>
+
+         <div class="preferredDate">
+            <label for="preferredDate">Preferred Date:</label>
+            <input type="date" id="preferredDate" name="date">
+         </div>
+
+         <div class="numberOfGuests">
+            <label for="numberOfGuests">Number of Guests:</label>
+            <input type="number" id="numberOfGuests" name="number">
+         </div>
+
+         <div class="message">
+         <label for="message">Special Requests:</label><br>
+         <textarea name="message" id="message"></textarea>
+         </div>
+
+         <button type="submit">Submit</button>
+      </fieldset>
+
+      </main>
+      <footer>
+         <p>Copyright &copy; 2024 Whiskers and Lattes Cat Cafe - All Rights Reserved Content/images from chatgpt, adobe stock and copilot</p>
+      </footer>
+   </body>
+</html>

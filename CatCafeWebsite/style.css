@@ -1,0 +1,378 @@
+body {
+    background-color: #ADF1FF;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Playfair Display", serif;
+}
+
+h1 {
+    font-size: 1.4rem;
+}
+
+fieldset {
+    border: 0.20rem solid #0034A3;
+    margin: 1rem;
+}
+fieldset legend {
+    background: #ADF1FF;
+    font-weight: bold;
+}
+
+label {
+    color: #3e0588;
+    width: 1rem;
+}
+
+input[type=text],
+input[type=email],
+input[type=tel],
+input[type=date],
+input[type=number],
+textarea
+ {
+    border: 0.10rem solid #000FE6;
+    border-radius: 0.30rem;
+    margin: 0.20rem;
+    padding: 0.5rem;
+    width: 17rem;
+}
+
+button {
+	background: #6831B9; /* 6811a1 */
+	border-radius: 0.50rem;
+	color: #080101;
+	margin: auto 2.5rem;
+	padding: 1rem;
+    width: 17rem;
+}
+button:hover {
+	background: #512791;
+}
+
+
+footer {
+    background-color: rgb(145, 189, 255);
+    margin-top: 1.5rem;
+    padding: 1.5rem;
+}
+footer p {
+    font-size: 0.85rem;
+    text-align: center;
+}
+
+
+/* Classes */
+
+.navbar {
+    align-items: center;
+    background-color: rgb(145, 189, 255);
+    display: grid;
+    grid-template-columns: auto auto;
+    padding: 1rem;
+}
+
+.navbar-logo img {
+    border-radius: 10%;
+    height: auto;
+    width: 120px;
+}
+
+.nav-links {
+    background-color: #1837B4;
+    display: none;
+    grid-template-columns: 1fr;
+    position: absolute;
+    right: 0;
+    top: 6rem;
+    width: 100%;
+}
+
+.nav-links ul {
+    display: grid;
+    grid-template-columns: 1fr;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-links a {
+    display: block;
+    color: #fff;
+    padding: 1rem;
+    text-decoration: none;
+}
+
+.nav-links a:hover {
+    color: #b3f2ff;
+}
+
+.nav-links li {
+    border-bottom: 1px solid #ADF1FF;
+}
+
+.hamburger {
+    color: #093b86bd;
+    cursor: pointer;
+    display: block;
+    font-size: 1.5rem;
+    justify-self: right;
+}
+
+.grid-container {
+    align-items: center;
+    display: grid;
+    grid-template-columns:repeat(1, 1fr);
+}
+.grid-container img {
+    margin-right: 2rem; 
+}
+.grid-container p {
+    margin-right: 2rem; 
+    font-size: 1rem;
+}
+
+.breakfast-image-items,
+.lunch-image-items,
+.hot-drinks-image-items,
+.cold-drinks-image-items
+{
+    justify-items: center;
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: 4fr 1fr;
+}
+
+.breakfast-image-items img 
+{
+    margin-top: 3rem;
+}
+
+.lunch-image-items img,
+.hot-drinks-image-items img,
+.cold-drinks-image-items img 
+{
+    margin-top: 1rem;
+}
+
+.firstName,
+.lastName,
+.email,
+.message,
+.phoneNumber,
+.preferredDate,
+.numberOfGuests
+{
+    align-self: center;
+    margin: 0.90rem;
+    padding: 0.90rem;
+}
+
+/* IDs */
+#wrapper {
+    margin: 1.5rem auto;
+    width:90%;
+}
+
+
+/* Media Queries */
+
+@media screen and (min-width: 768px) {
+
+    #wrapper {
+        width:85%;
+    }    
+    
+    .nav-links {
+        background: none;
+        display: grid;
+        grid-template-columns: repeat(4, auto);
+        justify-self: end;
+        position: static;
+        width: auto;
+    }
+
+    .nav-links ul {
+        gap: 1rem;
+        grid-template-columns: repeat(5, auto);
+    }
+
+    .nav-links li {
+        border: none;
+
+    }
+    
+    .hamburger {
+        display: none;
+    }
+    .grid-container {
+        display: block;
+        grid-template-columns: 2fr 1fr;
+        margin: auto 10rem;
+    }
+    .grid-container img {
+        width: 500px;
+        height: 320px;
+    }
+    .grid-container p {
+        font-size: 1.2rem;
+    }
+
+    .section-one,
+    .section-two,
+    .section-three {
+        margin: auto 10rem;
+    }
+}
+
+
+@media screen and (min-width: 1024px) {
+    h1 {
+        margin: auto 2.2rem;
+    }
+
+    #wrapper {
+        width:85%;
+    }    
+    
+    .nav-links {
+        background: none;
+        display: grid;
+        grid-template-columns: repeat(4, auto);
+        justify-self: end;
+        position: static;
+        width: auto;
+    }
+
+    .nav-links ul {
+        gap: 1rem;
+        grid-template-columns: repeat(5, auto);
+    }
+
+    .nav-links li {
+        border: none;
+
+    }
+    
+    .hamburger {
+        display: none;
+    }
+
+    .grid-container {
+        display: block;
+        grid-template-columns: 2fr 1fr;
+        margin: auto 10rem;
+    }
+    .grid-container img {
+        width: 500px;
+        height: 320px;
+    }
+    .grid-container p {
+        font-size: 1.2rem;
+    }
+
+    .section-one,
+    .section-two,
+    .section-three {
+        margin: auto 10rem;
+    } 
+}
+
+
+@media screen and (min-width: 1440px) {
+    #wrapper {
+        width:50%;
+    }    
+    
+    .nav-links {
+        background: none;
+        display: grid;
+        grid-template-columns: repeat(4, auto);
+        justify-self: end;
+        position: static;
+        width: auto;
+    }
+
+    .nav-links ul {
+        gap: 1rem;
+        grid-template-columns: repeat(5, auto);
+    }
+
+    .nav-links li {
+        border: none;
+
+    }
+    
+    .hamburger {
+        display: none;
+    }
+
+    .grid-container {
+        display: block;
+        grid-template-columns: 2fr 1fr;
+        margin: auto 10rem;
+    }
+    .grid-container img {
+        width: 500px;
+        height: 320px;
+    }
+    .grid-container p {
+        font-size: 1.2rem;
+    }
+
+    .section-one,
+    .section-two,
+    .section-three {
+        margin: auto 10rem;
+    }
+}
+
+
+
+@media screen and (min-width: 1920px) {
+    #wrapper {
+        width:85%;
+    }    
+    
+    .nav-links {
+        background: none;
+        display: grid;
+        grid-template-columns: repeat(4, auto);
+        justify-self: end;
+        position: static;
+        width: auto;
+    }
+
+    .nav-links ul {
+        gap: 1rem;
+        grid-template-columns: repeat(5, auto);
+    }
+
+    .nav-links li {
+        border: none;
+
+    }
+    
+    .hamburger {
+        display: none;
+    }
+
+    .grid-container {
+        display: block;
+        grid-template-columns: 2fr 1fr;
+        margin: auto 10rem;
+    }
+    .grid-container img {
+        width: 500px;
+        height: 320px;
+    }
+    .grid-container p {
+        font-size: 1.2rem;
+    }
+
+    .section-one,
+    .section-two,
+    .section-three {
+        margin: auto 10rem;
+    }
+}
